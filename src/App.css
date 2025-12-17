@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+}
+
+/* Container center & responsive */
+ .container {
+   height: 100vh;
+   width: 100vw; /* Use 100% of the viewport width */
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   padding: 10px; /* small padding for mobile */
+}
+
+.calculator {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+    /* This centers content inside the calculator */
+    flex-direction: column;
+   background: #ffffff;
+   height: 90vw; /* You can set a fixed height or leave it dynamic */
+   width: 50vw; /* or any desired width */
+  /* max-width: 500px; /* Prevents it from getting too large */
+   padding: 25px 22px;
+   border-radius: 14px;
+   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+   animation: fadeIn 0.6s ease;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Headings */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1d2671;
+  letter-spacing: 0.5px;
+}
+
+/* Labels & inputs */
+label {
+  display: block;
+  align-items: center;
+  justify-content: center;
+  margin-top: 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #444;
+}
+
+input,
+select {
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px 10px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #1d2671;
+  box-shadow: 0 0 0 2px rgba(29, 38, 113, 0.15);
+}
+
+/* Buttons */
+.btn {
+  width: 100%;
+  margin-top: 14px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.blue {
+  background: linear-gradient(135deg, #1d2671, #3a7bd5);
+}
+.green {
+  background: linear-gradient(135deg, #11998e, #38ef7d);
+}
+
+/* Result box */
+.result {
+  margin-top: 18px;
+  padding: 14px;
+  background: #f5f7ff;
+  border-left: 4px solid #1d2671;
+  border-radius: 8px;
+  font-size: 14px;
+  white-space: pre-line;
+  color: #222;
+}
+
+/* Mobile friendly adjustments */
+@media (max-width: 480px) {
+  .calculator {
+    padding: 20px 15px;
+  }
+
+  input,
+  select {
+    padding: 10px 8px;
+  }
+
+  .btn {
+    padding: 10px;
+  }
+}
